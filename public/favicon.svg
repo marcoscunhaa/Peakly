@@ -1,0 +1,21 @@
+<svg width="44" height="44" viewBox="0 0 44 44" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Background with Amazon Orange gradient -->
+  <rect width="44" height="44" rx="12" fill="url(#logoGradient)" />
+
+  <!-- Chart bars - ascending design -->
+  <rect x="10" y="26" width="4" height="8" rx="1.5" fill="white" fill-opacity="0.5" />
+  <rect x="16" y="22" width="4" height="12" rx="1.5" fill="white" fill-opacity="0.7" />
+  <rect x="22" y="16" width="4" height="18" rx="1.5" fill="white" fill-opacity="0.9" />
+  <rect x="28" y="10" width="4" height="24" rx="1.5" fill="white" />
+
+  <!-- Peak indicator - small circle at the top -->
+  <circle cx="30" cy="8" r="2" fill="white" />
+
+  <!-- Amazon Orange gradient definition -->
+  <defs>
+    <linearGradient id="logoGradient" x1="0" y1="0" x2="44" y2="44" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FF9900" />
+      <stop offset="1" stop-color="#E88B00" />
+    </linearGradient>
+  </defs>
+</svg>
